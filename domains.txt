@@ -155,3 +155,7 @@ t4.richmediastudio.com
 tlx.3lift.com
 video-outstream.rubiconproject.com
 visitor.omnitagjs.com
+
+# --- added by domain watcher on 2026-12-05 ---
+api.w.inmobi.com
+sync.inmobi.com
